@@ -16,7 +16,7 @@ const translations = {
 
     // Privacy Policy
     privacyTitle: "Privacy Policy",
-    privacyEffectiveDate: "Effective date: September 17, 2026",
+    privacyEffectiveDate: "<strong>Effective date:</strong> September 17, 2026",
     privacyDescription: "Privacy Policy for Reminders CL, a mobile reminder and event organization app by Cloud Lab. Effective September 17, 2026.",
     tocTitle: "Table of Contents",
     tocIntro: "Introduction",
@@ -44,7 +44,7 @@ const translations = {
     deleteTitle: "Delete Your Reminders CL Account",
     deleteDescription: "This page allows you to request deletion of your Reminders CL account and associated personal data.",
     deleteHowTo: "How to request deletion",
-    deleteHowToText: "To request deletion of your Reminders CL account and associated data, contact us at",
+    deleteHowToText: 'To request deletion of your Reminders CL account and associated data, contact us at <a href="mailto:arthur.darkvoid@gmail.com">arthur.darkvoid@gmail.com</a> using the email address associated with your account.',
     deleteImportant: "Important:",
     deleteImportantText: "The placeholder [PRIVACY_CONTACT_EMAIL] must be replaced with the real privacy or support email address before this page is published and submitted to Google Play.",
     deleteInfoInclude: "Information to include in your request",
@@ -71,7 +71,7 @@ const translations = {
     deleteProcessing: "Processing",
     deleteProcessingText: "Deletion requests will be reviewed and processed within a reasonable period, subject to applicable legal and operational requirements.",
     deleteContact: "Contact",
-    deleteContactText: "If you have questions about account deletion, contact us at",
+    deleteContactText: 'If you have questions about account deletion, contact us at <a href="mailto:arthur.darkvoid@gmail.com">arthur.darkvoid@gmail.com</a>.',
 
     // Auth Callback
     callbackTitle: "Registration Complete",
@@ -85,7 +85,7 @@ const translations = {
     callbackStep2: "Use the email and password you just created to log in",
     callbackStep3: "Start creating reminders and organizing your events",
     callbackNeedHelp: "Need Help?",
-    callbackNeedHelpText: "If you encounter any issues logging in, please contact us at",
+    callbackNeedHelpText: 'If you encounter any issues logging in, please contact us at <a href="mailto:arthur.darkvoid@gmail.com">arthur.darkvoid@gmail.com</a>.',
     callbackSuccessTitle: "Registration Successful!",
     callbackSuccessMessage: "Your account has been created successfully. You can now log in to the app.",
     callbackSuccessButton: "Got it!"
@@ -106,7 +106,7 @@ const translations = {
 
     // Privacy Policy
     privacyTitle: "Chính sách quyền riêng tư",
-    privacyEffectiveDate: "Ngày có hiệu lực: 17 tháng 9 năm 2026",
+    privacyEffectiveDate: "<strong>Ngày có hiệu lực:</strong> 17 tháng 9 năm 2026",
     privacyDescription: "Chính sách quyền riêng tư cho Reminders CL, ứng dụng nhắc nhở và tổ chức sự kiện di động của Cloud Lab. Có hiệu lực từ ngày 17 tháng 9 năm 2026.",
     tocTitle: "Mục lục",
     tocIntro: "Giới thiệu",
@@ -134,7 +134,7 @@ const translations = {
     deleteTitle: "Xóa tài khoản Reminders CL của bạn",
     deleteDescription: "Trang này cho phép bạn yêu cầu xóa tài khoản Reminders CL và dữ liệu cá nhân liên quan của bạn.",
     deleteHowTo: "Cách yêu cầu xóa",
-    deleteHowToText: "Để yêu cầu xóa tài khoản Reminders CL và dữ liệu liên quan của bạn, hãy liên hệ với chúng tôi tại",
+    deleteHowToText: 'Để yêu cầu xóa tài khoản Reminders CL và dữ liệu liên quan của bạn, hãy liên hệ với chúng tôi tại <a href="mailto:arthur.darkvoid@gmail.com">arthur.darkvoid@gmail.com</a> bằng địa chỉ email liên kết với tài khoản của bạn.',
     deleteImportant: "Quan trọng:",
     deleteImportantText: "Trình giữ chỗ [PRIVACY_CONTACT_EMAIL] phải được thay thế bằng địa chỉ email quyền riêng tư hoặc hỗ trợ thực tế trước khi trang này được xuất bản và gửi tới Google Play.",
     deleteInfoInclude: "Thông tin cần bao gồm trong yêu cầu của bạn",
@@ -161,7 +161,7 @@ const translations = {
     deleteProcessing: "Xử lý",
     deleteProcessingText: "Yêu cầu xóa sẽ được xem xét và xử lý trong một khoảng thời gian hợp lý, tùy thuộc vào các yêu cầu pháp lý và vận hành hiện hành.",
     deleteContact: "Liên hệ",
-    deleteContactText: "Nếu bạn có câu hỏi về việc xóa tài khoản, hãy liên hệ với chúng tôi tại",
+    deleteContactText: 'Nếu bạn có câu hỏi về việc xóa tài khoản, hãy liên hệ với chúng tôi tại <a href="mailto:arthur.darkvoid@gmail.com">arthur.darkvoid@gmail.com</a>.',
 
     // Auth Callback
     callbackTitle: "Đăng ký hoàn tất",
@@ -175,7 +175,7 @@ const translations = {
     callbackStep2: "Sử dụng email và mật khẩu bạn vừa tạo để đăng nhập",
     callbackStep3: "Bắt đầu tạo nhắc nhở và tổ chức sự kiện của bạn",
     callbackNeedHelp: "Cần trợ giúp?",
-    callbackNeedHelpText: "Nếu bạn gặp bất kỳ vấn đề nào khi đăng nhập, hãy liên hệ với chúng tôi tại",
+    callbackNeedHelpText: 'Nếu bạn gặp bất kỳ vấn đề nào khi đăng nhập, hãy liên hệ với chúng tôi tại <a href="mailto:arthur.darkvoid@gmail.com">arthur.darkvoid@gmail.com</a>.',
     callbackSuccessTitle: "Đăng ký thành công!",
     callbackSuccessMessage: "Tài khoản của bạn đã được tạo thành công. Bây giờ bạn có thể đăng nhập vào ứng dụng.",
     callbackSuccessButton: "Đã hiểu!"
@@ -194,10 +194,10 @@ function detectLanguage() {
   return 'vi'; // Default to Vietnamese
 }
 
-// Get translation for a key
+// Get translation for a key. Returns undefined if the key is missing so callers can keep original content.
 function t(key) {
   const lang = detectLanguage();
-  return translations[lang][key] || translations['en'][key] || key;
+  return translations[lang][key] !== undefined ? translations[lang][key] : translations['en'][key];
 }
 
 // Apply translations to all elements with data-i18n attribute
@@ -208,7 +208,8 @@ function applyTranslations() {
   // Update title
   const titleKey = document.querySelector('title')?.getAttribute('data-i18n');
   if (titleKey) {
-    document.title = t(titleKey);
+    const value = t(titleKey);
+    if (value !== undefined) document.title = value;
   }
 
   // Update meta description
@@ -216,14 +217,23 @@ function applyTranslations() {
   if (metaDesc) {
     const descKey = metaDesc.getAttribute('data-i18n');
     if (descKey) {
-      metaDesc.setAttribute('content', t(descKey));
+      const value = t(descKey);
+      if (value !== undefined) metaDesc.setAttribute('content', value);
     }
   }
 
-  // Update all elements with data-i18n attribute
+  // Update all elements with data-i18n attribute (text content only)
   document.querySelectorAll('[data-i18n]').forEach(element => {
     const key = element.getAttribute('data-i18n');
-    element.textContent = t(key);
+    const value = t(key);
+    if (value !== undefined) element.textContent = value;
+  });
+
+  // Update all elements with data-i18n-html attribute (allows HTML in translations, e.g. links)
+  document.querySelectorAll('[data-i18n-html]').forEach(element => {
+    const key = element.getAttribute('data-i18n-html');
+    const value = t(key);
+    if (value !== undefined) element.innerHTML = value;
   });
 
   // Update all elements with data-i18n-placeholder attribute
