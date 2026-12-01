@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="callbackTitle">Registration Complete | Reminders CL by Cloud Lab</title>
+  <meta name="description" data-i18n="callbackDescription" content="Your account has been successfully created on Reminders CL. Please return to the app to log in with your new account.">
+  <link rel="canonical" href="https://reminders.cloudlab.name/auth/callback">
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .success-container {
+      max-width: 600px;
+      margin: 60px auto;
+      text-align: center;
+      padding: 40px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(102, 126, 234, 0.3);
+      color: white;
+      animation: fadeInUp 0.6s ease-out;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .success-icon {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 24px;
+      background: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: scaleIn 0.5s ease-out 0.2s both;
+    }
+
+    @keyframes scaleIn {
+      from {
+        transform: scale(0);
+      }
+      to {
+        transform: scale(1);
+      }
+    }
+
+    .success-icon svg {
+      width: 50px;
+      height: 50px;
+      color: #667eea;
+    }
+
+    .success-title {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      animation: fadeIn 0.6s ease-out 0.4s both;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+
+    .success-message {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 32px;
+      opacity: 0.95;
+      animation: fadeIn 0.6s ease-out 0.5s both;
+    }
+
+    .next-steps {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+      text-align: left;
+      animation: fadeIn 0.6s ease-out 0.6s both;
+    }
+
+    .next-steps h3 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .next-steps ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .next-steps li {
+      padding: 10px 0;
+      padding-left: 32px;
+      position: relative;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .next-steps li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      color: #4ade80;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .help-section {
+      font-size: 14px;
+      opacity: 0.9;
+      animation: fadeIn 0.6s ease-out 0.7s both;
+    }
+
+    .help-section a {
+      color: white;
+      text-decoration: underline;
+    }
+
+    .help-section a:hover {
+      text-decoration: none;
+    }
+
+    .footer-links {
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 14px;
+      animation: fadeIn 0.6s ease-out 0.8s both;
+    }
+
+    .footer-links a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      .success-container {
+        margin: 20px;
+        padding: 30px 20px;
+      }
+
+      .success-title {
+        font-size: 24px;
+      }
+
+      .success-message {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/" aria-label="Reminders CL home" data-i18n="brand">Reminders CL</a>
+      <span class="byline" data-i18n="byline">by Cloud Lab</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="success-container">
+      <div class="success-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+
+      <h1 class="success-title" data-i18n="callbackSuccessTitle">Registration Successful!</h1>
+      <p class="success-message" data-i18n="callbackSuccessMessage">Your account has been created successfully. You can now log in to the app.</p>
+
+      <div class="next-steps">
+        <h3 data-i18n="callbackNextSteps">Next Steps</h3>
+        <ul>
+          <li data-i18n="callbackStep1">Open the Reminders CL app on your device</li>
+          <li data-i18n="callbackStep2">Use the email and password you just created to log in</li>
+          <li data-i18n="callbackStep3">Start creating reminders and organizing your events</li>
+        </ul>
+      </div>
+
+      <div class="help-section">
+        <p data-i18n="callbackNeedHelpText">If you encounter any issues logging in, please contact us at <a href="mailto:arthur.darkvoid@gmail.com">arthur.darkvoid@gmail.com</a>.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="/" data-i18n="home">Reminders CL home</a>
+        <a href="/privacy-policy" data-i18n="privacyPolicy">Privacy Policy</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> <span data-i18n="copyright">Cloud Lab. All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <script src="/assets/translations.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

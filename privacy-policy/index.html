@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy | Reminders CL by Cloud Lab</title>
-  <meta name="description" content="Privacy Policy for Reminders CL, a mobile reminder and event organization app by Cloud Lab. Effective September 17, 2026.">
+  <title data-i18n="privacyTitle">Privacy Policy | Reminders CL by Cloud Lab</title>
+  <meta name="description" data-i18n="privacyDescription" content="Privacy Policy for Reminders CL, a mobile reminder and event organization app by Cloud Lab. Effective September 17, 2026.">
   <link rel="canonical" href="https://reminders.cloudlab.name/privacy-policy">
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="/" aria-label="Reminders CL home">Reminders CL</a>
-      <span class="byline">by Cloud Lab</span>
+      <a class="brand" href="/" aria-label="Reminders CL home" data-i18n="brand">Reminders CL</a>
+      <span class="byline" data-i18n="byline">by Cloud Lab</span>
     </div>
   </header>
 
   <main class="container policy">
     <article>
       <header class="policy-header">
-        <h1>Privacy Policy</h1>
-        <p class="effective-date"><strong>Effective date:</strong> September 17, 2026</p>
+        <h1 data-i18n="privacyTitle">Privacy Policy</h1>
+        <p class="effective-date"><strong data-i18n="privacyEffectiveDate">Effective date:</strong> September 17, 2026</p>
       </header>
 
       <nav aria-label="Table of contents" class="toc">
@@ -169,7 +169,7 @@
       <section id="contact">
         <h2>20. Contact Information</h2>
         <p>If you have questions or requests about this Privacy Policy or your data, please contact us at:</p>
-        <p><a href="mailto:[PRIVACY_CONTACT_EMAIL]">[PRIVACY_CONTACT_EMAIL]</a></p>
+        <p><a href="mailto:arthur.darkvoid@gmail.com">arthur.darkvoid@gmail.com</a></p>
         <p>Cloud Lab</p>
       </section>
     </article>
@@ -177,11 +177,12 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>© <span id="year"></span> Cloud Lab. All rights reserved.</p>
-      <p><a href="/">Reminders CL home</a></p>
+      <p>© <span id="year"></span> <span data-i18n="copyright">Cloud Lab. All rights reserved.</span></p>
+      <p><a href="/" data-i18n="home">Reminders CL home</a></p>
     </div>
   </footer>
 
+  <script src="/assets/translations.js"></script>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
